@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi Página Cloud 🚀</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      text-align: center;
+    }
+    header {
+      padding: 60px 20px;
+      background: rgba(0, 0, 0, 0.3);
+    }
+    header h1 {
+      font-size: 3rem;
+      animation: fadeIn 2s ease-in-out;
+    }
+    header p {
+      font-size: 1.2rem;
+    }
+    .button {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 25px;
+      background: #ff9800;
+      color: white;
+      border-radius: 25px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .button:hover {
+      background: #e68900;
+    }
+    section {
+      padding: 50px 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 15px;
+      max-width: 400px;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      padding: 15px;
+      background: rgba(0, 0, 0, 0.5);
+      font-size: 0.9rem;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>☁️ Bienvenido al Cloud Computing</h1>
+    <p>Ejemplo práctico de una página en <b>GitHub Pages</b></p>
+    <a href="#info" class="button">Ver más</a>
+  </header>
+
+  <section id="info">
+    <h2>¿Qué es el Cloud? 💡</h2>
+    <div class="card">
+      <p>Es el uso de servidores remotos en Internet para almacenar, gestionar y procesar datos, en lugar de hacerlo en tu propio computador.</p>
+    </div>
+    <div class="card">
+      <h3>Ejemplo práctico 🚀</h3>
+      <p>Esta página está publicada gratis en la nube con <b>GitHub Pages</b>.</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>Hecho con ❤️ para mis estudiantes de Ingeniería de Sistemas</p>
+  </footer>
+</body>
+</html>
